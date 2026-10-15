@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> このリポジトリは [hiphapis/claude-plugins](https://github.com/hiphapis/claude-plugins/tree/main/plugins/docs-with-obsidian) に移行し、アーカイブされました。インストール: `/plugin marketplace add hiphapis/claude-plugins` → `/plugin install docs-with-obsidian@hiphapis`
+
 # docs-with-obsidian
 
 [English](README.md) | [한국어](README.ko.md) | **日本語** | [中文](README.zh-CN.md)
